@@ -1,0 +1,9 @@
+*
+!nodira/
+!nodira/*.py
+!demo.py
+!live.py
+!bot.py
+!test_*.py
+!requirements.txt
+!Dockerfile

@@ -1,0 +1,13 @@
+__pycache__/
+*.sqlite*
+.env
+
+data/
+.venv/
+*.db*
+.env.*
+!.env.example
+
+.DS_Store
+*.bundle
+publish-nodira.command

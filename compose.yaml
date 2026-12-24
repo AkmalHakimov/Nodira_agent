@@ -1,0 +1,8 @@
+services:
+  nodira:
+    build: .
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+    init: true
+    restart: unless-stopped
